@@ -1,0 +1,8 @@
+{
+  "name": "Klivra Studio",
+  "short_name": "Klivra",
+  "theme_color": "#F2EEE5",
+  "background_color": "#F2EEE5",
+  "display": "standalone",
+  "icons": [{ "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }]
+}
