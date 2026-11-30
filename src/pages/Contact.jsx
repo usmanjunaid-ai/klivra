@@ -4,11 +4,7 @@ import { ArrowUpRight, MapPin, MessageCircle } from 'lucide-react'
 import PageHeader from '../components/PageHeader.jsx'
 import { SITE, whatsappLink } from '../lib/site.js'
 
-<<<<<<< HEAD
-const SERVICES = ['Website', 'AI assistant', 'Knowledge system', 'Business automation', 'Custom system', 'Not sure yet']
-=======
 const SERVICES = ['AI assistant', 'Knowledge system', 'Business automation', 'Custom system', 'Not sure yet']
->>>>>>> 4901a0e (Initial commit)
 
 export default function Contact() {
   const [params] = useSearchParams()
@@ -44,11 +40,7 @@ export default function Contact() {
             >
               <MessageCircle size={18} strokeWidth={2} /> Chat with us on WhatsApp
             </a>
-<<<<<<< HEAD
-            <dl className="mt-10 space-y-6 border-t border-ink/30 pt-8 text-[0.98rem]">
-=======
             <dl className="mt-10 space-y-6 border-t border-line pt-8 text-[0.98rem]">
->>>>>>> 4901a0e (Initial commit)
               <div>
                 <dt className="label text-mute">Studio</dt>
                 <dd className="mt-2 flex items-start gap-2"><MapPin size={18} className="mt-[3px] shrink-0" /> {SITE.city}, Pakistan. Working worldwide.</dd>
@@ -84,11 +76,7 @@ export default function Contact() {
                 {SERVICES.map((s) => (
                   <label key={s} className="cursor-pointer">
                     <input type="radio" name="service" value={s} checked={form.service === s} onChange={set('service')} className="peer sr-only" />
-<<<<<<< HEAD
-                    <span className="block rounded-[3px] border-[1.5px] border-ink px-4 py-2.5 text-[0.93rem] font-medium transition-colors peer-checked:bg-ink peer-checked:text-paper peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">
-=======
                     <span className="block rounded-[12px] border border-line px-4 py-2.5 text-[0.93rem] font-medium transition-colors peer-checked:bg-ink peer-checked:text-paper peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">
->>>>>>> 4901a0e (Initial commit)
                       {s}
                     </span>
                   </label>

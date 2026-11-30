@@ -37,11 +37,7 @@ function useRouteEffects() {
       const el = document.getElementById(decodeURIComponent(hash.slice(1)))
       if (el) return el.scrollIntoView()
     }
-<<<<<<< HEAD
-    window.scrollTo(0, 0)
-=======
     window.scrollTo({ top: 0, behavior: 'instant' })
->>>>>>> 4901a0e (Initial commit)
   }, [pathname, hash])
 }
 
@@ -50,22 +46,14 @@ export default function Layout() {
   const { pathname } = useLocation()
   return (
     <>
-<<<<<<< HEAD
-      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-[3px] focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">
-=======
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">
->>>>>>> 4901a0e (Initial commit)
         Skip to content
       </a>
       <Header />
       <main id="main" key={pathname} className="page-enter">
         <Outlet />
       </main>
-<<<<<<< HEAD
-      {pathname !== '/contact' && <CtaBand />}
-=======
       {pathname !== '/contact' && !pathname.startsWith('/direct') && <CtaBand />}
->>>>>>> 4901a0e (Initial commit)
       <Footer />
       <WhatsAppFab />
     </>

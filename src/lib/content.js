@@ -1,54 +1,17 @@
 // Copy that is shared by several pages. Plain data, edit freely.
 
 export const TRUST = [
-<<<<<<< HEAD
-  { title: 'Built around your goals', body: 'No unnecessary features. Just what your business needs.' },
-  { title: 'A clear process', body: 'Defined scope, transparent pricing and regular updates.' },
-  { title: 'Based in Karachi. Built worldwide.', body: 'Working with ambitious businesses beyond borders.' },
-=======
   { title: 'Only what you need', body: 'Features that do not earn their place get left out.' },
   { title: 'A quote before we start', body: 'Scope, price and timeline are written down and agreed first.' },
   { title: 'Karachi-based, remote by default', body: 'We work with clients in other countries and time zones.' },
->>>>>>> 4901a0e (Initial commit)
 ]
 
 export const SERVICES = [
   {
-<<<<<<< HEAD
-    id: 'web',
-    n: '01',
-    title: 'Websites & digital experiences',
-    headline: 'Make a first impression that brings people closer to buying.',
-    intro: [
-      'A potential customer discovers your business. They visit your website. Within seconds, they decide whether to trust you.',
-      'We design and develop websites that communicate your value, showcase what you offer and make taking the next step effortless.',
-    ],
-    points: [
-      'Custom website design and development',
-      'Mobile-first responsive experiences',
-      'Service and product showcases',
-      'WhatsApp enquiries and booking integrations',
-      'Contact forms and lead capture',
-      'Google Maps and social integrations',
-      'On-page SEO foundations and performance optimisation',
-    ],
-    cta: 'Build my website',
-    contactService: 'Website',
-    stack: ['React', 'Tailwind CSS', 'Vite'],
-    visual: 'web',
-    project: 'splendid-beauty-salon',
-  },
-  {
-    id: 'agents',
-    n: '02',
-    title: 'AI customer support & conversational agents',
-    headline: 'Your customers deserve answers. Even when your team is busy.',
-=======
     id: 'agents',
     n: '01',
     title: 'AI customer support & conversational agents',
     headline: 'Answer the same question once, then let the assistant handle the next hundred.',
->>>>>>> 4901a0e (Initial commit)
     intro: [
       'Stop making customers wait for answers to questions your business already knows how to answer.',
       'We build intelligent assistants that understand your business information, respond to common enquiries and guide customers through useful actions.',
@@ -64,17 +27,6 @@ export const SERVICES = [
     ],
     cta: 'Build my AI assistant',
     contactService: 'AI assistant',
-<<<<<<< HEAD
-    stack: ['LangGraph', 'FastAPI'],
-    visual: 'chat',
-    project: 'karachi-grill-house',
-  },
-  {
-    id: 'knowledge',
-    n: '03',
-    title: 'AI knowledge systems',
-    headline: 'All your business knowledge. Easier to access.',
-=======
     stack: ['LangGraph', 'LangChain', 'FastAPI'],
     visual: 'chat',
     project: 'ai-customer-support-agent',
@@ -84,7 +36,6 @@ export const SERVICES = [
     n: '02',
     title: 'AI knowledge systems',
     headline: 'Ask a question, get the answer and the page it came from.',
->>>>>>> 4901a0e (Initial commit)
     intro: [
       "Your important information shouldn't be buried across hundreds of documents, spreadsheets and internal files.",
       'We build knowledge assistants that help your team search business information, retrieve relevant answers and trace responses back to their original sources.',
@@ -102,15 +53,6 @@ export const SERVICES = [
     contactService: 'Knowledge system',
     stack: ['FastAPI', 'LangGraph', 'ChromaDB', 'MySQL'],
     visual: 'rag',
-<<<<<<< HEAD
-    project: 'knowledge-assistant',
-  },
-  {
-    id: 'automation',
-    n: '04',
-    title: 'Business automation & AI workflows',
-    headline: 'Give repetitive work to systems. Give people time back.',
-=======
     project: 'enterprise-rag-agent',
   },
   {
@@ -118,7 +60,6 @@ export const SERVICES = [
     n: '03',
     title: 'Business automation & AI workflows',
     headline: 'Let software do the copying, chasing and reminding.',
->>>>>>> 4901a0e (Initial commit)
     intro: [
       'Manual data entry, repetitive follow-ups and disconnected business tools slow teams down.',
       'We connect your workflows and build intelligent automations that handle routine tasks, move information between systems and keep operations moving.',
@@ -136,48 +77,28 @@ export const SERVICES = [
     contactService: 'Business automation',
     stack: ['LangGraph', 'FastAPI', 'MySQL'],
     visual: 'flow',
-<<<<<<< HEAD
-    project: 'customer-support-automation',
-=======
     project: 'ai-outbound-system',
->>>>>>> 4901a0e (Initial commit)
   },
 ]
 
 export const AUDIENCES = [
   {
     who: 'Beauty, salons & wellness',
-<<<<<<< HEAD
-    what: 'Give your business an online presence that reflects the quality of your work. Showcase your services, highlight your portfolio and make booking enquiries easier.',
-    start: 'Business website + WhatsApp enquiries.',
-    to: '/services#web',
-=======
     what: 'Take booking enquiries, answer service and price questions and send appointment reminders on WhatsApp, without tying up your front desk.',
     start: 'WhatsApp AI booking assistant.',
     to: '/services#agents',
->>>>>>> 4901a0e (Initial commit)
   },
   {
     who: 'Restaurants & hospitality',
     what: 'Make it easier for guests to discover your menu, ask questions and place orders. Give your team support with conversational AI and connected workflows.',
-<<<<<<< HEAD
-    start: 'Restaurant website + AI concierge.',
-=======
     start: 'AI concierge for menu, orders and reservations.',
->>>>>>> 4901a0e (Initial commit)
     to: '/services#agents',
   },
   {
     who: 'Clinics & appointment-based businesses',
-<<<<<<< HEAD
-    what: 'Help potential customers understand your services, find essential information and submit appointment requests without unnecessary friction.',
-    start: 'Professional website + enquiry automation.',
-    to: '/services#web',
-=======
     what: 'Help patients and customers find essential information and submit appointment requests, with follow-ups and reminders handled automatically.',
     start: 'AI enquiry assistant + appointment workflow.',
     to: '/services#automation',
->>>>>>> 4901a0e (Initial commit)
   },
   {
     who: 'E-commerce & retail',
@@ -196,23 +117,6 @@ export const AUDIENCES = [
 export const PROCESS = [
   {
     n: '01',
-<<<<<<< HEAD
-    title: 'Understand',
-    lead: 'First, we get to know your business.',
-    body: "We discuss your goals, current challenges, customers and existing processes. Then we identify what needs to be built and what doesn't.",
-  },
-  {
-    n: '02',
-    title: 'Create',
-    lead: 'Turn the right idea into a working solution.',
-    body: "We plan the experience, design the interface and develop the underlying system. You'll have visibility into progress and opportunities to review the work.",
-  },
-  {
-    n: '03',
-    title: 'Deliver',
-    lead: 'Ready to become part of your business.',
-    body: 'We test, deploy and hand over your solution, explain how everything works and provide the support agreed for your project.',
-=======
     title: 'Discover',
     lead: 'How the business really runs.',
     body: 'What does your team repeat? Where do customers wait? Where does information live? We work out what is worth building, and what is not.',
@@ -240,45 +144,17 @@ export const PROCESS = [
     title: 'Optimize',
     lead: 'Checked against real use.',
     body: 'Conversations and actions are logged, quality is measured on real questions, and support continues as agreed in the quote.',
->>>>>>> 4901a0e (Initial commit)
   },
 ]
 
 export const PROCESS_NOTE =
-<<<<<<< HEAD
-  'Small websites can move quickly. More complex AI systems receive a realistic timeline based on their scope, integrations and testing requirements.'
-=======
   'A simple assistant or automation can go live quickly. More complex AI systems receive a realistic timeline based on their scope, integrations and testing requirements.'
->>>>>>> 4901a0e (Initial commit)
 
 export const TIERS = [
   {
     n: '01',
-<<<<<<< HEAD
-    name: 'Website development',
-    headline: 'Make your online presence work harder.',
-    intro:
-      'From your first business website to a complete digital experience, we create custom websites that communicate your value, showcase your services and turn visitors into enquiries.',
-    items: [
-      'Custom UI/UX design and development',
-      'Responsive layouts across devices',
-      'Custom pages and functionality',
-      'WhatsApp and contact integrations',
-      'Forms, maps and social integrations',
-      'Performance optimisation',
-      'Testing and deployment',
-    ],
-    cta: 'Discuss your website',
-    contactService: 'Website',
-  },
-  {
-    n: '02',
-    name: 'AI & business automation',
-    headline: 'Let technology handle the repetitive.',
-=======
     name: 'AI assistants & automation',
     headline: 'Assistants and workflows.',
->>>>>>> 4901a0e (Initial commit)
     intro:
       'Make customer interactions faster and everyday operations more efficient with AI assistants and automated workflows designed around your business.',
     items: [
@@ -286,11 +162,7 @@ export const TIERS = [
       'WhatsApp and website chat integrations',
       'Business-specific knowledge integration',
       'Customer enquiry automation',
-<<<<<<< HEAD
-      'Lead capture and qualification',
-=======
       'Lead capture, scoring and follow-up',
->>>>>>> 4901a0e (Initial commit)
       'Multi-step workflow automation',
       'Human handoff and escalation',
     ],
@@ -298,34 +170,19 @@ export const TIERS = [
     contactService: 'AI assistant',
   },
   {
-<<<<<<< HEAD
-    n: '03',
-    name: 'Custom business systems',
-    headline: 'Complex requirements. Purpose-built solutions.',
-=======
     n: '02',
     name: 'Custom AI & business systems',
     headline: 'When off-the-shelf tools do not fit.',
->>>>>>> 4901a0e (Initial commit)
     intro:
       "When off-the-shelf tools aren't enough, we design and develop custom systems that connect your data, applications and business processes into one cohesive solution.",
     items: [
       'Technical architecture and planning',
-<<<<<<< HEAD
-      'Custom backend development',
-      'Database design and integration',
-      'API and third-party integrations',
-      'AI-powered knowledge systems',
-      'Testing and system evaluation',
-      'Deployment and documentation',
-=======
       'AI knowledge systems with source citations',
       'Multi-agent workflows',
       'Custom backend development',
       'Database design and integration',
       'API and third-party integrations',
       'Testing, evaluation and deployment',
->>>>>>> 4901a0e (Initial commit)
     ],
     cta: 'Discuss a custom project',
     contactService: 'Custom system',
@@ -351,11 +208,6 @@ export const QUOTE_ITEMS = [
 
 // Only tools that appear in the projects on this site.
 export const TOOLBOX = [
-<<<<<<< HEAD
-  { group: 'Websites', items: ['React', 'Tailwind CSS', 'Vite'] },
-  { group: 'AI & agents', items: ['LangGraph', 'RAG', 'Groq'] },
-  { group: 'Data & backend', items: ['FastAPI', 'ChromaDB', 'MySQL'] },
-=======
   { group: 'AI & agents', items: ['LangGraph', 'LangChain', 'RAG', 'Groq'] },
   { group: 'Data & backend', items: ['FastAPI', 'ChromaDB', 'MySQL', 'Docker'] },
   { group: 'Interfaces', items: ['React', 'WhatsApp', 'Telegram'] },
@@ -439,5 +291,4 @@ export const FAQ_PRICING = [
     q: 'How long does a project take?',
     a: 'A simple assistant or automation can go live quickly. Larger systems get a realistic timeline based on their scope, integrations and testing needs, and it is written into the proposal.',
   },
->>>>>>> 4901a0e (Initial commit)
 ]

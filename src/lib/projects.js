@@ -1,125 +1,13 @@
 // Plain data (no JSX) so the build-time prerender script can read it too.
 // `preview` picks the interactive demo in src/components/previews/index.jsx.
 // Add `liveUrl: 'https://...'` to any project to show an "Open live demo" button on its page.
-<<<<<<< HEAD
-=======
 // A project with a `caseStudy` object gets the long-form project page (architecture, how it works,
 // screenshots, decisions, stack, result). `cover`, `demoVideo` and every `caseStudy.media` file live in /public and
 // are hidden automatically when missing. `liveUrl` shows an "Open live demo" button, `repoUrl` a "View source" button.
->>>>>>> 4901a0e (Initial commit)
 // Only describe integrations and functionality that are actually implemented, and keep
 // concept projects, prototypes and independent builds clearly labelled in `kind`.
 export const PROJECTS = [
   {
-<<<<<<< HEAD
-    slug: 'splendid-beauty-salon',
-    preview: 'splendid',
-    n: '01',
-    kind: 'Live demo website',
-    title: 'Splendid Beauty Salon & Spa',
-    headline: 'A salon website built to make booking on WhatsApp effortless.',
-    description:
-      'A professional website for a beauty salon and spa in North Nazimabad, Karachi, presenting hair, skin, bridal makeup, nails, mehndi and perfumes, with appointment booking through WhatsApp.',
-    listLabel: 'The experience includes',
-    includes: [
-      'Service-focused presentation of hair, skin, bridal, nails, mehndi and perfumes',
-      'Appointment booking through WhatsApp',
-      'Local presence for North Nazimabad, Karachi',
-    ],
-    stack: ['React', 'Tailwind CSS', 'Vite'],
-    cta: 'Visit the live demo',
-    liveUrl: 'https://splendid-salon-demo.vercel.app/',
-    tint: '#E3D6C6',
-    note: 'Demo website built by Klivra Studio. Open the live site to explore it.',
-  },
-  {
-    slug: 'aurelle',
-    preview: 'salon',
-    n: '02',
-    kind: 'Concept website',
-    title: 'Aurelle',
-    headline: 'A better online experience for beauty businesses.',
-    description:
-      'A premium website concept for a modern beauty studio, designed to make services easier to explore and appointments easier to request.',
-    listLabel: 'The experience includes',
-    includes: [
-      'Elegant, service-focused design',
-      'Dedicated bridal and beauty sections',
-      'Visual portfolio and gallery',
-      'WhatsApp appointment enquiries',
-      'Location and contact integration',
-    ],
-    stack: ['React', 'Tailwind CSS', 'Vite'],
-    cta: 'Explore the experience',
-    tint: '#EBCDBE',
-    note: 'Concept website preview. Sample business and pricing.',
-  },
-  {
-    slug: 'karachi-grill-house',
-    preview: 'chat',
-    n: '03',
-    kind: 'AI concierge concept',
-    title: 'Karachi Grill House',
-    headline: "A restaurant assistant that knows what's on the menu.",
-    description:
-      'An AI restaurant concierge concept that handles menu enquiries, builds customer orders, calculates totals and guides guests through reservation requests.',
-    listLabel: 'The experience includes',
-    includes: [
-      'Conversational menu discovery',
-      'Context-aware customer interactions',
-      'Dynamic order building',
-      'Automatic order calculations',
-      'Table reservation request workflow',
-    ],
-    stack: ['LangGraph', 'FastAPI', 'AI integrations'],
-    cta: 'Explore the assistant',
-    tint: '#D5F25C',
-    note: 'Illustrative conversation. Live ordering and reservation confirmation depend on connected business systems. Press the replay icon to watch it again.',
-  },
-  {
-    slug: 'knowledge-assistant',
-    preview: 'rag',
-    n: '04',
-    kind: 'Independent build',
-    title: 'Knowledge Assistant',
-    headline: 'Find the answer. Know where it came from.',
-    description:
-      'An AI-powered knowledge system that turns scattered business documents into a searchable source of information, helping users find relevant answers without manually searching through files.',
-    listLabel: 'The system includes',
-    includes: [
-      'Multi-document retrieval',
-      'Context-aware answer generation',
-      'Source-level citations',
-      'Retrieval and verification workflows',
-      'Structured document management',
-    ],
-    stack: ['FastAPI', 'LangGraph', 'ChromaDB', 'MySQL', 'React'],
-    cta: 'Explore the system',
-    tint: '#C9D9D0',
-    note: 'Sample query on demo documents.',
-  },
-  {
-    slug: 'customer-support-automation',
-    preview: 'agents',
-    n: '05',
-    kind: 'Independent build',
-    title: 'Customer Support Automation',
-    headline: 'From incoming questions to organised resolutions.',
-    description:
-      'An intelligent customer support system designed to understand customer requests, retrieve relevant information, manage support tickets and escalate issues when human assistance is needed.',
-    listLabel: 'The system includes',
-    includes: [
-      'Customer intent classification',
-      'Automated response generation',
-      'Order and ticket management',
-      'Human escalation workflows',
-      'Database-connected operations',
-    ],
-    stack: ['LangGraph', 'FastAPI', 'MySQL', 'Groq'],
-    cta: 'Explore the system',
-    tint: '#F0C987',
-    note: 'Illustrative workflow.',
-=======
     slug: 'ai-customer-support-agent',
     preview: 'support',
     n: '01',
@@ -400,6 +288,5 @@ export const PROJECTS = [
     stack: ['WhatsApp', 'Telegram', 'AI agent'],
     cta: 'See how it works',
     tint: '#FFB81C',
->>>>>>> 4901a0e (Initial commit)
   },
 ]

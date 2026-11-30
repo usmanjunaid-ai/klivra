@@ -1,16 +1,8 @@
-<<<<<<< HEAD
-=======
 import { useEffect, useState } from 'react'
->>>>>>> 4901a0e (Initial commit)
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check } from 'lucide-react'
 import NotFound from './NotFound.jsx'
 import Reveal from '../components/Reveal.jsx'
-<<<<<<< HEAD
-import { PREVIEWS } from '../components/previews/index.jsx'
-import { PROJECTS } from '../lib/projects.js'
-
-=======
 import CoverImage from '../components/CoverImage.jsx'
 import FlowStages from '../components/FlowStages.jsx'
 import ProofMedia from '../components/ProofMedia.jsx'
@@ -44,7 +36,6 @@ function CaseSection({ n, label, className = '', children }) {
   )
 }
 
->>>>>>> 4901a0e (Initial commit)
 export default function ProjectPage() {
   const { slug } = useParams()
   const i = PROJECTS.findIndex((p) => p.slug === slug)
@@ -52,12 +43,6 @@ export default function ProjectPage() {
   const project = PROJECTS[i]
   const next = PROJECTS[(i + 1) % PROJECTS.length]
   const { full: Full, height } = PREVIEWS[project.preview]
-<<<<<<< HEAD
-
-  return (
-    <>
-      <header className="border-b border-ink/20">
-=======
   const cs = project.caseStudy
 
   // Case-study sections that have content, numbered in order.
@@ -75,7 +60,6 @@ export default function ProjectPage() {
   return (
     <>
       <header className="border-b border-line">
->>>>>>> 4901a0e (Initial commit)
         <div className="wrap pb-12 pt-10 md:pb-16 md:pt-14">
           <Link to="/work" className="label inline-flex items-center gap-2 text-mute hover:text-ink">
             <ArrowLeft size={14} strokeWidth={2} /> All work
@@ -85,21 +69,6 @@ export default function ProjectPage() {
             {project.title}
           </h1>
           <p className="rise-in mt-6 max-w-[36ch] text-[clamp(1.3rem,2.4vw,1.8rem)] font-semibold leading-[1.2]" style={{ animationDelay: '120ms' }}>{project.headline}</p>
-<<<<<<< HEAD
-        </div>
-      </header>
-
-      <section className="border-b border-ink/20 py-14 md:py-20" style={{ background: project.tint }}>
-        <div className="wrap">
-          <div className="frame mx-auto w-full max-w-[760px] bg-white" style={{ height }}>
-            <Full />
-          </div>
-          <p className="label mx-auto mt-8 max-w-[70ch] text-center text-ink/70">{project.note}</p>
-        </div>
-      </section>
-
-      <section className="py-16 md:py-24">
-=======
 
           {cs && (project.liveUrl || project.repoUrl) && (
             <div className="rise-in mt-9" style={{ animationDelay: '180ms' }}>
@@ -134,7 +103,6 @@ export default function ProjectPage() {
       </section>
 
       <section className={cs ? 'border-b border-line py-16 md:py-24' : 'py-16 md:py-24'}>
->>>>>>> 4901a0e (Initial commit)
         <Reveal className="wrap grid gap-12 md:grid-cols-12 md:gap-10">
           <div className="md:col-span-4">
             <p className="label text-mute">Overview</p>
@@ -145,11 +113,7 @@ export default function ProjectPage() {
             <ul className="mt-4 space-y-3 text-[1rem]">
               {project.includes.map((it) => (
                 <li key={it} className="flex items-start gap-3">
-<<<<<<< HEAD
-                  <Check size={18} strokeWidth={2.5} className="mt-[3px] shrink-0" />
-=======
                   <span className="tick" aria-hidden="true" />
->>>>>>> 4901a0e (Initial commit)
                   {it}
                 </li>
               ))}
@@ -161,11 +125,7 @@ export default function ProjectPage() {
                 <p className="label text-mute">Built with</p>
                 <ul className="mt-4 mb-8 flex flex-wrap gap-2">
                   {project.stack.map((s) => (
-<<<<<<< HEAD
-                    <li key={s} className="label rounded-full border border-ink/40 px-2.5 py-1">{s}</li>
-=======
                     <li key={s} className="label rounded-full border border-line px-2.5 py-1">{s}</li>
->>>>>>> 4901a0e (Initial commit)
                   ))}
                 </ul>
               </>
@@ -173,11 +133,7 @@ export default function ProjectPage() {
             <Link to="/contact" className="btn btn-ghost">
               Start a project like this <ArrowUpRight size={18} strokeWidth={2} />
             </Link>
-<<<<<<< HEAD
-            {project.liveUrl && (
-=======
             {!cs && project.liveUrl && (
->>>>>>> 4901a0e (Initial commit)
               <a href={project.liveUrl} target="_blank" rel="noreferrer" className="btn btn-primary mt-4">
                 Open live demo <ArrowUpRight size={18} strokeWidth={2} />
               </a>
@@ -186,10 +142,6 @@ export default function ProjectPage() {
         </Reveal>
       </section>
 
-<<<<<<< HEAD
-      <section className="border-t border-ink/20">
-        <Link to={`/work/${next.slug}`} className="group block">
-=======
       {cs && (
         <>
           {cs.problem && (
@@ -275,7 +227,6 @@ export default function ProjectPage() {
 
       <section className="border-t border-line">
         <Link to={next.href || `/work/${next.slug}`} className="group block">
->>>>>>> 4901a0e (Initial commit)
           <div className="wrap flex items-center justify-between gap-6 py-12 md:py-16">
             <div>
               <p className="label text-mute">Next project</p>
