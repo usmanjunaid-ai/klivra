@@ -10,7 +10,7 @@ export const SITE = {
   // TODO: replace with your real WhatsApp number, country code first, digits only (e.g. 923001234567).
   whatsapp: '923353800214',
   // Optional: add an email address and it shows up on the Contact page and in the footer.
-  email: 'usman.junaid.dev@gmail.com',
+  email: 'contact@klivra.co',
   city: 'Karachi',
   // Small eyebrow chip in the hero. Set to '' to hide it.
   eyebrow: 'AI automation studio · Karachi, Pakistan',
